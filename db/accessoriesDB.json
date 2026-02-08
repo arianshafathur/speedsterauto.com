@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "name": "Tow Strap",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "images": [
+      {
+        "url": "../assets/ACC/BRTS-BLK.jpeg",
+        "color": "#000000"
+      },
+      {
+        "url": "../assets/ACC/BRTS-RED.jpeg",
+        "color": "#D2042D"
+      },
+      {
+        "url": "../assets/ACC/BRTS-BLU.jpeg",
+        "color": "#306EFF"
+      },
+      {
+        "url": "../assets/ACC/BRTS-GRN.jpeg",
+        "color": "#00FF00"
+      },
+      {
+        "url": "../assets/ACC/BRTS-CMFL.jpeg",
+        "color": "#808000"
+      },
+      {
+        "url": "../assets/ACC/BRTS-PUR.jpeg",
+        "color": "#800080"
+      },
+      {
+        "url": "../assets/ACC/BRTS-PNK.jpeg",
+        "color": "#FFC0CB"
+      },
+      {
+        "url": "../assets/ACC/BRTS-ORG.jpeg",
+        "color": "#FFA500"
+      },
+      {
+        "url": "../assets/ACC/BRTS-YLW.jpeg",
+        "color": "#FFFF00"
+      }
+    ],
+    "description": "If you’re the least bit daring or adventurous, chances are high that you’ll find yourself stranded on the side of the road or the track some time in the future. Even if you just daily drive your vehicle and avoid doing anything out of the ordinary, you could still find yourself stuck in the middle of nowhere. If you hope to be rescued by a tow truck or a benevolent passer-by without further damaging your vehicle, your vehicle should be tow ready. This is especially true if your vehicle is lowered or equipped with custom body panels. A careless or inexperienced tow truck driver might opt for less-than-optimal points from which to pull your car, resulting in scratched paint, cracked bumpers or completely torn off panels. Don’t let this happen to you: prepare for the worst with BRAUM tow straps! They’re strong, durable and stylish so you can emerge from any ditch in style and safety."
+  },
+  {
+    "id": 2,
+    "name": "Harness Pads",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "images": [
+      {
+        "url": "../assets/ACC/BRHP-2BLK.jpeg",
+        "color": "#000000"
+      },
+      {
+        "url": "../assets/ACC/BRHP-2RED.jpeg",
+        "color": "#D2042D"
+      },
+      {
+        "url": "../assets/ACC/BRHP-2BLU.jpeg",
+        "color": "#306EFF"
+      }
+    ],
+    "description": "Whether you’re using the factory 3 point seat belt on a completely stock car or a high horsepower track monster with 6 point harnesses, a roll cage, and fixed bucket seats, seat belts can get uncomfortable. The edge of the belt can rub on your skin and the pressure of the belt against your chest can become downright painful over time. If you can relate, consider our harness pads made by Braum. Their soft and plushy feel will help reduce driver fatigue (and passenger fatigue, for that matter) and keep that irritating belt from bothering you during long, monotonous drives or short, spirited ones. They come in three different colors (black, red and blue) with a beautifully stitched logo and are easy to install; just pry each pad apart to release the Velcro, slip them over your seat belt, and press the Velcro together again!\n\n- Choose from Red, Black or Blue\n- Comes in a set of two\n- Easy Velcro installation"
+  },
+  {
+    "id": 3,
+    "name": "Universal Side Mount Bracket",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": false,
+    "images": [
+      {
+        "url": "../assets/ACC/BRAC-UNSS.jpeg",
+        "color": "#000000"
+      }
+    ],
+    "description": "BRAUM Steel Offset Universal Side Mount\n\nThe BRAUM Side Mount is an “L” shaped bracket sold in pairs (left and right) used to install side mount seats. Side mount seats have the mounting holes on the side of the seat rather then the bottom so a Side Mount or similar product is required for installation.\n\nThe BRAUM Steel Offset Universal Side Mount is made from 1/8th inch thick steel which complies with FIA’s required thickness, weighs approximately 3.5 lbs, and is powder coated black. These will fit Side Mount Seats offered by most seat manufacturers. The wider slots allow the Side Mounts to be compatible with most other seat manufacturers as well but we have not test fitted them all. The Side Mounts are made to bolt directly to sliders but have multiple slots for adjustability when direct mounting (eliminating sliders).\n90 Degree VS Offset Side Mount\n- 90 Degree Side Mounts are the most common type and should be used when the width of the sliders is narrower then the width of the seat so the sliders sit under the seat.\n- Offset Side Mounts are less common and should be used when the width of the sliders is equal to or wider then the width of the seat.\n- Either 90 Degree or Offset Side Mounts can be used when direct mounting without sliders.\n\nDISCLAIMERS\n- Sold as a left and right for one seat.\n- Hardware is sold separately."
+  },
+  {
+    "id": 4,
+    "name": "Venom Series Harness Gormmets",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": false,
+    "images": [
+      {
+        "url": "../assets/ACC/BRAC-VNGR.jpeg",
+        "color": "#000000"
+      }
+    ],
+    "description": "These original BRAUM replacement harness grommets/inserts fit the VENOM, FALCON S Series sport seats. Whether you’re looking to further show your individuality by custom painting the grommets or simply need replacements, these will provide the perfect snap-on solution.\n\n-Comes with 1 mating pair of replacement grommets (good for one seat)\n- Compatible with BRAUM VENOM & FALCON S series sport seats\n- Direct snap-on installation\n- Made of high performance injection molded ABS plastic"
+  },
+  {
+    "id": 5,
+    "name": "Elite Series Harness Gormmets",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": false,
+    "images": [
+      {
+        "url": "../assets/ACC/BRAC-ELGR.jpeg",
+        "color": "#000000"
+      }
+    ],
+    "description": "These original BRAUM replacement harness grommets/inserts will fit all of the ELITE’s Series sport seats. Whether you’re looking to further show your individuality by custom painting the grommets or simply need replacements, they will provide the perfect snap-on solution.\n\n- Comes with 1 mating pair of replacement grommets (good for one seat)\n- Compatible with BRAUM Elite, Elite-X, Elite-S, Elite-R series sport seats\n- Direct snap-on installation\n- Made of high performance injection molded ABS plastic"
+  },
+  {
+    "id": 6,
+    "name": "Seat Belt Guide",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": false,
+    "images": [
+      {
+        "url": "../assets/ACC/BRAC-SBGD.jpeg",
+        "color": "#000000"
+      }
+    ],
+    "description": "This seat belt guide provides the best solution to keep your OEM seat belt in reach if your vehicle is not yet equipped with racing harnesses. It also prevents the OEM seat belt from rubbing against your seat.\n\n- Fits ELITE, ELITE-R, ELITE-X, ELITE-S, VENOM, VENOM-X, VENOM-R, FALCON-S, ORUE & ORUE-S Series Seats\n- Comes with one seat belt guide for one seat\n- Works for either driver or passenger seat\n- Durable leatherette material\n- Completely removable\n- Velcro closure"
+  },
+  {
+    "id": 7,
+    "name": "Side Bolster Protectors",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": false,
+    "images": [
+      {
+        "url": "../assets/ACC/BRAC-BOCV.jpeg",
+        "color": "#000000"
+      }
+    ],
+    "description": "More wear and tear on the side bolsters doesn't have to become a trade-off for having the extra hip support of your bucket seats. Slip on these custom fitted Leatherette Side Bolster Protectors, embossed with the signature BRAUM logo, to extend the longevity of your VENOM-R, ELITE-R, FALCON S, FALCON R & FALCON-X's.\n\n- Comes with 1 pair of protectors (for 1 seat)- Custom fitted for VENOM-R, ELITE-R, FALCON S, FALCON R & FALCON-X Series Seats (may fit other bucket seats with side harness slots)\n- Durable leatherette material\n- Velcro closure"
+  },
+  {
+    "id": 8,
+    "name": "FITTED SEAT PROTECTOR COVER",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": false,
+    "images": [
+      {
+        "url": "../assets/ACC/BRAC-ELSC.jpeg",
+        "color": "#000000"
+      }
+    ],
+    "description": "This fitted seat protector will shield your BRAUM Elite, Elite-X, Elite-S and Venom series seat from dirt and rain or any other harsh conditions, without losing the signature shape of the Elite Series silhouette. Whether you are putting your seats or car in storage, want to keep your seats in pristine condition before a show, or lending your car to a friend, slipping these official BRAUM seat protectors on them is the best way to make sure they stay fresh!\n\n- Custom fitted for Elite, Elite-X, Elite-S and Venom series seats\n- High durability leatherette materia\n- Velcro elastic strap keeps cover secured"
+  },
+  {
+    "id": 9,
+    "name": "Logo Hooded Sweatshirt",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": false,
+    "images": [
+      {
+        "url": "../assets/ACC/BRPR-BKHD-L.jpeg",
+        "color": "#000000"
+      }
+    ],
+    "description": "Don't let the weather stop you from going for a cruise. This official BRAUM Logo Hooded Sweatshirt will provide you with all the warmth and comfort you need to fight the elements.\n\nFeatures:\n\n- 52% cotton 48% polyester blended fleece fabric\n- Imported\n- Soft, mid- weight fleece\n- Removable black drawcord (Not shown)\n- Pull-On closure\n- Pill resistant\n- Reinforced seams for durability\n- Available in X-Large, Large & Medium\n"
+  },
+  {
+    "id": 10,
+    "name": "Logo T-shirt",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": false,
+    "images": [
+      {
+        "url": "../assets/ACC/BRPR-BKTS-XL.png",
+        "color": "#000000"
+      },
+      {
+        "url": "../assets/ACC/BRPR-BKTS-L.png",
+        "color": "#000000"
+      }
+    ],
+    "description": "Don't let the weather stop you from going for a cruise. This official BRAUM Logo T-Shirt will provide you with all the comfort you need in the summer days.\n\nFeatures:\n\n- 40% cotton 60% polyester blended fleece fabric\n- Imported\n- Soft, mid\n- weight fleece\n- Pill resistant\n- Reinforced seams for durability"
+  }
+]

@@ -1,0 +1,1288 @@
+[
+  {
+    "id": 1,
+    "name": "FALCON-S SERIES Reclinable FRP Composite Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | HOUNDSTOOTH FABRIC | CARBON FIBER COMPOSITE HONEYCOMB - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-BHCF",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-BHCF_01.jpeg" },
+          { "url": "../assets/RS/BRR9R-BHCF_02.jpeg" },
+          { "url": "../assets/RS/BRR9R-BHCF_03.jpeg" },
+          { "url": "../assets/RS/BRR9R-BHCF_05.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | ALCANTARA INSERT | CARBON FIBER COMPOSITE HONEYCOMB - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-BACF",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-BACF_1.png" },
+          { "url": "../assets/RS/BRR9R-BACF_2.png" },
+          { "url": "../assets/RS/BRR9R-BACF_3.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | ALCANTARA INSERTS | RED STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-BKRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-BKRS_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_4.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_5.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_6.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "RED LEATHERETTE | ALCANTARA INSERT | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-RDBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-RDBS_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-RDBS_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-RDBS_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-RDBS_4.jpeg" },
+          { "url": "../assets/RS/BRR9R-RDBS_5.jpeg" },
+          { "url": "../assets/RS/BRR9R-RDBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BRITISH TAN LEATHERETTE | ALCANTARA INSERT | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-BTBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-BTBS_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-BTBS_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-BTBS_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-BTBS_4.jpeg" },
+          { "url": "../assets/RS/BRR9R-BTBS_5.jpeg" },
+          { "url": "../assets/RS/BRR9R-BTBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "MAROON LEATHERETTE | ALCANTARA INSERT | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-MRBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-MRBS_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-MRBS_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-MRBS_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-MRBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "WHITE LEATHERETTE | ALCANTARA INSERT | WHITE STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-WHBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-WHBS_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-WHBS_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-WHBS_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-WHBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE |RED PLAID - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-RPRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-RPRS_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-RPRS_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-RPRS_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-RPRS_5.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | GREY STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-BKJQ",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-BKJQ_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKJQ_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKJQ_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKJQ_4.jpeg" }
+        ]
+      },
+      {
+        "name": "RED CLOTH | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-RDJQ",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-RDJQ_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-RDJQ_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-RDJQ_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-RDJQ_Dimensions.jpeg" }
+        ]
+      }
+    ],
+    "description": "BRAUM Racing’s BRAND NEW FALCON-S lightweight composite reclining series seats are wrapped in luxurious black leatherette & black alcantara / fabric inserts in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is both refined and well-proportioned. FALCON-S Seats are a new design by BRAUM Racing, featuring the classic shape of the FALCON series mixed with the sleek lines of the VENOM series. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments. \n\nThe FALCON-S Series are exclusive, all-new reclining racing seats from BRAUM Racing. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight composite frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit. Vehicle specific seat brackets sold separately.\n\nStrong, lightweight FRP Composite Construction\n2 available options w/ Carbon Fiber Composite Honeycomb Pattern\nInjected Molded Foam\nHigh side bolster for extra leg support\nSingle handle-type reclining mechanism\nBottom mount style (will need vehicle-specific seat brackets)\nVehicle Specific Seat Bracket REQUIRED! (Sold Separately)\nComes with two seats and dual lock sliders for front-back adjustment\nFits up to 36” waist comfortably\nNet Weight approximately 23.7 lbs\nSold as pairs\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing.  "
+  },
+  {
+    "id": 2,
+    "name": "VIPER-X SERIES Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | RED HOUNDSTOOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR3-BKRH3",
+        "subimages": [
+          { "url": "../assets/RS/BRR3-BKRH3_1.jpeg" },
+          { "url": "../assets/RS/BRR3-BKRH3_2.jpeg" },
+          { "url": "../assets/RS/BRR3-BKRH3_3.jpeg" },
+          { "url": "../assets/RS/BRR3-BKRH3_4.jpeg" },
+          { "url": "../assets/RS/BRR3-BKRH3_5.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | SNAKESKIN EDITION - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR3-KMBK3",
+        "subimages": [
+          { "url": "../assets/RS/BRR3-KMBK3_1.jpeg" },
+          { "url": "../assets/RS/BRR3-KMBK3_2.jpeg" },
+          { "url": "../assets/RS/BRR3-KMBK3_3.jpeg" },
+          { "url": "../assets/RS/BRR3-KMBK3_4.jpeg" },
+          { "url": "../assets/RS/BRR3-KMBK3_5.jpeg" },
+          { "url": "../assets/RS/BRR3-KMBK3_dimension.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK SUEDE INSERTS | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR3-BKGS3",
+        "subimages": [
+          { "url": "../assets/RS/BRR3-BKGS3_1.jpeg" },
+          { "url": "../assets/RS/BRR3-BKGS3_2.jpeg" },
+          { "url": "../assets/RS/BRR3-BKGS3_3.jpeg" },
+          { "url": "../assets/RS/BRR3-BKGS3_4.jpeg" },
+          { "url": "../assets/RS/BRR3-BKGS3_5.jpeg" },
+          { "url": "../assets/RS/BRR3-BKGS3-dimension.jpeg" }
+        ]
+      },
+      {
+        "name": "RED LEATHERETTE | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR3-RDBK3",
+        "subimages": [
+          { "url": "../assets/RS/BRR3-RDBK3_1.jpeg" },
+          { "url": "../assets/RS/BRR3-RDBK3_2.jpeg" },
+          { "url": "../assets/RS/BRR3-RDBK3_3.jpeg" },
+          { "url": "../assets/RS/BRR3-RDBK3_4.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK JACQUARD | WHITE PIPING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR3-BFWP3",
+        "subimages": [
+          { "url": "../assets/RS/BRR3-BFWP3_1.jpeg" },
+          { "url": "../assets/RS/BRR3-BFWP3_2.jpeg" },
+          { "url": "../assets/RS/BRR3-BFWP3_3.jpeg" },
+          { "url": "../assets/RS/BRR3-BFWP3_4.jpeg" },
+          { "url": "../assets/RS/BRR3-BFWP_5.jpeg" },
+          { "url": "../assets/RS/BRR3-BFWP_6.jpeg" },
+          { "url": "../assets/RS/BRR3-BFWP3-diamension.jpeg" }
+        ]
+      },
+      {
+        "name": "RED JACQUARD | BLACK PIPING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR3-RFBP3",
+        "subimages": [
+          { "url": "../assets/RS/BRR3-RFBP3_1.jpeg" },
+          { "url": "../assets/RS/BRR3-RFBP3_2.jpeg" },
+          { "url": "../assets/RS/BRR3-RFBP3_3.jpeg" },
+          { "url": "../assets/RS/BRR3-RFBP3_4.jpeg" },
+          { "url": "../assets/RS/BRR3-RFBP3_5.jpeg" }
+        ]
+      }
+    ],
+    "description": "The VIPER X series racing seats are designed for those who like to have their cake and eat it too. With the VIPER X series seats you don’t have to choose between practicality and performance. Like the rest of the BRAUM lineup, the VIPER X series seats offer street-friendly features like an easy to adjust, handle-type reclining mechanism, as well as easy to clean and aesthetically pleasing leatherette. All this in a track-friendly package, with features like high thigh bolsters—the most aggressive in our lineup. Like the other seats in BRAUM’s lineup, the VIPER X series seats are also made with high strength steel tubular frames wrapped in our proprietary heat-and-pressure sensitive injection-molded foam for a one-of-a-kind fit and unmatched comfort. The result is a seat with all the benefits of a seat made for the street—the looks, durability, and ease of maintenance of leatherette and the convenience of a reclining mechanism—as well as the benefits of a track-oriented seat, like high-friction jacquard fabric for high-contact areas (back and legs) and aggressive bolstering. The VIPER X series seats are track ready without requiring track exclusivity, still allowing for effortless ingress and egress.\n\nStrong, lightweight steel tubular frame\nInjection molded foam\nPerfect size for narrow interior\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n22.8 lbs. (without bracket or sliders)\nFits up to 40” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  },
+  {
+    "id": 3,
+    "name": "ELITE-X Series Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | DIAMOND EDITION | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-BDDGS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-BDDGS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDDGS_2.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | DIAMOND EDITION | RED STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details! ",
+        "SKU": "BRR1X-BDRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-BDRS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDRS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDRS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDRS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | DIAMOND EDITION | WHITE TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-BDDWS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-BDDWS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDDWS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDDWS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDDWS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "WHITE LEATHERETTE | DIAMOND EDITION | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-WDDBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-WDDBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-WDDBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-WDDBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-WDDBS_4.jpeg" },
+          { "url": "../assets/RS/BRR1X-WDDBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | DIAMOND EDITION | RED TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-BDDRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-BDDRS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDDRS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-BDDRS_3.jpeg" }
+        ]
+      },
+      {
+        "name": "RED LEATHERETTE | DIAMOND EDITION | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-RDDBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-RDDBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-RDDBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-RDDBS_3.jpeg" }
+        ]
+      },
+      {
+        "name": "NAVY DENIM | ORANGE STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-NDOS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-NDOS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-NDOS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-NDOS_4.jpeg" },
+          { "url": "../assets/RS/BRR1X-NDOS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | KOMODO EDITION - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-BKRT",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-BKRT_2-682x1024.jpeg" },
+          { "url": "../assets/RS/BRR1X-BKBS-Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "RED LEATHERETTE | KOMODO EDITION - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-RDRT",
+        "subimages": [{ "url": "../assets/RS/BRR1X-RDRT_2-683x1024.jpeg" }]
+      },
+      {
+        "name": "BRITISH TAN LEATHERETTE | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-BTBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-BTBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-BTBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-BTBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-BTBS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "MAROON LEATHERETTE | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-MRBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-MRBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-MRBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-MRBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-MRBS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "RED LEATHERETTE | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-RDBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-RDBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-RDBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-RDBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-RDBS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "WHITE LEATHERETTE | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-WHBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-WHBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-WHBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-WHBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-WHBS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-BKBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-BKBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-BKBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-BKBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-BKBS_4.jpeg" },
+          { "url": "../assets/RS/BRR1X-BKBS-Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-BKRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1X-BKRS_1.jpeg" },
+          { "url": "../assets/RS/BRR1X-BKRS_2.jpeg" },
+          { "url": "../assets/RS/BRR1X-BKRS_3.jpeg" },
+          { "url": "../assets/RS/BRR1X-BKRS_4.jpeg" }
+        ]
+      }
+    ],
+
+    "description": "BRAUM Racing’s BRAND NEW ELITE-X Series seats are wrapped in luxurious black leatherette in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is both refined and well-proportioned. ELITE-X Seats are a new design by BRAUM Racing, featuring the classic shape of the ELITE series mixed with the sleek lines of the VENOM series. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments. Choose between 2 different stitching colors for the perfect matching or contrasting interior.\n\nThese seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit.\n\nStrong, lightweight steel tubular frameInjection molded foam\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets) \nComes with two seats and dual lock sliders for front-back adjustment25 lbs. (without bracket or sliders) \nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 4,
+    "name": "ELITE-S Series Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | BLACK HOUNDSTOOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1S-BKBH",
+        "subimages": [
+          { "url": "../assets/RS/BRR1S-BKBH_1.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBH_2.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBH_2.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBH_3.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBH_4.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBH_5.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED HOUNDSTOOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1S-BKRH",
+        "subimages": [
+          { "url": "../assets/RS/BRR1S-BKRH_1.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRH_2.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRH_3.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRH_4.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRH_5.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK CLOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1S-BKBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1S-BKBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBS_4.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLUE CLOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1S-BKBU",
+        "subimages": [
+          { "url": "../assets/RS/BRR1S-BKBU_1.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBU_2.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBU_3.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBU_4.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKBU_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED CLOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKRD2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKRD2_2_large.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRD_1.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRD_2.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRD_3.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRD_4.jpeg" },
+          { "url": "../assets/RS/BRR1S-BKRD_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED PLAID - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1S-RDPF",
+        "subimages": [
+          { "url": "../assets/RS/BRR1S-RDPF_1.jpeg" },
+          { "url": "../assets/RS/BRR1S-RDPF_2.jpeg" },
+          { "url": "../assets/RS/BRR1S-RDPF_3.jpeg" },
+          { "url": "../assets/RS/BRR1S-RDPF_4.jpeg" },
+          { "url": "../assets/RS/BRR1S-RDPF_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | GREY PLAID - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1S-GYPF",
+        "subimages": [
+          { "url": "../assets/RS/BRR1S-GYPF_1.jpeg" },
+          { "url": "../assets/RS/BRR1S-GYPF_2.jpeg" },
+          { "url": "../assets/RS/BRR1S-GYPF_3.jpeg" },
+          { "url": "../assets/RS/BRR1S-GYPF_4.jpeg" },
+          { "url": "../assets/RS/BRR1S-GYPF_5.jpeg" },
+          { "url": "../assets/RS/BRR1S-GYPF_Dimensions.jpeg" }
+        ]
+      }
+    ],
+    "description": "BRAUM Racing’s BRAND NEW ELITE-S Series seats are wrapped in luxurious black leatherette in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is both refined and well-proportioned. ELITE-S Seats are a new design by BRAUM Racing, featuring the classic shape of the ELITE series mixed with the sleek lines of the VENOM series. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments. Choose between 5 different stitching colors for the perfect matching or contrasting interior.\n\nThe ELITE-S Series are exclusive, all-new reclining racing seats from BRAUM Racing. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit.\n\nStrong, lightweight steel tubular frame\nInjection molded foam\nHigh side bolster for extra leg support\n7 color options\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets) \nComes with two seats and dual lock sliders for front-back adjustment\n25 lbs. (without bracket or sliders) \nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 5,
+    "name": "ELITE-V2 SERIES Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | HONEYCOMB SUEDE | RED STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-HXRS2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-HXRS2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-HXRS2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-HXRS2_3.jpeg" },
+          { "url": "../assets/RS/BRR1-HXRS2_4.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | HONEYCOMB SUEDE | GREY STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-HXGS2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-HXGS2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-HXGS2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-HXGS2_3.jpeg" },
+          { "url": "../assets/RS/BRR1-HXGS2_4.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_601x601.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK SUEDE | YELLOW PIPING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BSYS2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BSYS2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BSYS2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BSYS2_3.jpeg" },
+          { "url": "../assets/RS/BRR1-BSYS2_4.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | HOUNDSTOOTH FABRIC - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BHGS2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BHGS2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BHGS2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BHGS2_3.jpeg" },
+          { "url": "../assets/RS/BRR1-BHGS2_4.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED FABRIC - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKRF2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKRF2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BKRF2_2_large.jpeg" },
+          { "url": "../assets/RS/BRR1-BKRF2_2.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK | WHITE LEATHERETTE - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKWW2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKWW2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BKWW2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BKWW2_3.jpeg" },
+          { "url": "../assets/RS/BRR1-BKWW2_4.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK | RED LEATHERETTE - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKRD2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKRD2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BKRD2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BKRD2_3.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK SUEDE - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BSRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BSRS_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BSRS_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BSRS_3.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKBS2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKBS2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BKBS2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BKBS2_3.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Dims_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BRITISH TAN LEATHERETTE | BLACK SUEDE | LOW BOLSTER VERSION - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BTLB2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BTLB2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BTLB2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BTLB2_3.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Low-Base_blk_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | GREY PLAID FABRIC | LOW BOLSTER VERSION - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-GPLB2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-GPLB2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-GPLB2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-GPLB2_3.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Low-Base_blk_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "MAROON LEATHERETTE | BLACK SUEDE | LOW BOLSTER VERSION - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-MRLB2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-MRLB2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-MRLB2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-MRLB2_3.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Low-Base_blk_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "RED LEATHERETTE | BLACK SUEDE | LOW BOLSTER VERSION - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-RBLB2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-RBLB2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-RBLB2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-RBLB2_3.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Low-Base_blk_600x600.jpeg" }
+        ]
+      },
+      {
+        "name": "WHITE LEATHERETTE | BLACK SUEDE | LOW BOLSTER VERSION - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-WBLB2",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-WBLB2_1.jpeg" },
+          { "url": "../assets/RS/BRR1-WBLB2_2.jpeg" },
+          { "url": "../assets/RS/BRR1-WBLB2_3.jpeg" },
+          { "url": "../assets/RS/ELITE-V2-Low-Base_blk_600x600.jpeg" }
+        ]
+      }
+    ],
+    "description": "Our Newest Elite V2 Series seats are wrapped in thick, high quality suede, S374 Fabric or leatherette in a sleek minimalist design and race-inspired shape. The result is an understated yet unmistakable silhouette that is at the same time both understated and conspicuous. Spectators will be left scratching their head over their OEM look and aggressive aftermarket appeal. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments.\n\nThe Elite V2 Series are exclusive, all-new reclinable racing seats from the up-and-coming innovator of racing equipment: BRAUM. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit.\n\nInjection molded foam\nStrong, lightweight steel tubular frame\nAvailable in high & low bolster version\nHandle-type reclining mechanism\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n25 lbs. (without bracket or sliders)\nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 6,
+    "name": "ELITE SERIES Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "RED SUEDE | WHITE STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-RSBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-RSBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1-RSBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1-RSBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1-RSBS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK SUEDE | GREY STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKSD",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKSD_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BKSD_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BKSD_3.jpeg" },
+          { "url": "../assets/RS/BRR1-BKSD_4.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKBS_1_1024x1024.jpeg" },
+          { "url": "../assets/RS/BRR1-BKBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BKBS_2_1024x1024.jpeg" },
+          { "url": "../assets/RS/BRR1-BKBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1-BKBS_4.jpeg" },
+          { "url": "../assets/RS/BRR1-BKBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKRS_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BKRS_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BKRS_3.jpeg" },
+          { "url": "../assets/RS/BRR1-BKRS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK JACQUARD | GREY STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BFGS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BFGS_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BFGS_2.jpeg" },
+          { "url": "../assets/RS/BRR1-BFGS_3.jpeg" },
+          { "url": "../assets/RS/BRR1-BFGS_4.jpeg" },
+          { "url": "../assets/RS/BRR1-BFGS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLUE CLOTH | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-UFBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-UFBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1-UFBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1-UFBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1-UFBS_4.jpeg" },
+          { "url": "../assets/RS/BRR1-UFBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "RED CLOTH | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-RFBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-RFBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1-RFBS_2.jpeg" },
+          { "url": "../assets/RS/BRR1-RFBS_3.jpeg" },
+          { "url": "../assets/RS/BRR1-RFBS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "BEIGE LEATHERETTE  - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BGBW",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BGBW_1.jpeg" },
+          {
+            "url": "../assets/RS/BRR1-BGBW_2_37ad8dd6-db57-4513-91db-0db1567c76dc.jpeg"
+          },
+          { "url": "../assets/RS/BRR1-BGBW_3.jpeg" },
+          { "url": "../assets/RS/BRR1-BGBW_4.jpeg" }
+        ]
+      },
+      {
+        "name": "RED LEATHERETTE  - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-RDBS",
+        "subimages": [{ "url": "../assets/RS/BRR1-RDBS_1-1-683x1024.jpeg" }]
+      },
+      {
+        "name": "MAROON LEATHERETTE  - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-MRBS",
+        "subimages": [{ "url": "../assets/RS/BRR1-MRBS_1_-683x1024.jpeg" }]
+      },
+      {
+        "name": "BRITISH TAN LEATHERETTE  - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BTBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BTBS_1.jpeg" },
+          { "url": "../assets/RS/BRR1-BTBS_2.jpeg" }
+        ]
+      }
+    ],
+    "description": "The Elite Series seats are wrapped in thick, high quality suede or leatherette in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is at the same time both understated and conspicuous. Spectators will be left scratching their head over their OEM look and aggressive aftermarket appeal. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments.\n\nThe Elite Series are exclusive, all-new reclinable racing seats from the up-and-coming innovator of racing equipment: BRAUM. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit.\n\nInjection molded foam\nStrong, lightweight steel tubular frame\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n25 lbs. (without bracket or sliders)\nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 7,
+    "name": "VENOM SERIES Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK | RED CLOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-BKRD",
+        "subimages": [
+          { "url": "../assets/RS/BRR7-BKRD_1.jpeg" },
+          { "url": "../assets/RS/BRR7-BKRD_2.jpeg" },
+          { "url": "../assets/RS/BRR7-BKRD_3.jpeg" },
+          { "url": "../assets/RS/BRR7-BKRD_4.jpeg" },
+          { "url": "../assets/RS/BRR7-BKRD_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | RED STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-BKRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR7-BKRS_1.jpeg" },
+          { "url": "../assets/RS/BRR7-BKRS_2.jpeg" },
+          { "url": "../assets/RS/BRR7-BKRS_3.jpeg" },
+          { "url": "../assets/RS/BRR7-BKRS_4.jpeg" },
+          { "url": "../assets/RS/BRR7-BKRS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-BKBK",
+        "subimages": [{ "url": "../assets/RS/BRR7-BKBK_1-683x1024.jpeg" }]
+      },
+      {
+        "name": "RED LEATHERETTE - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-RDBS",
+        "subimages": [{ "url": "../assets/RS/BRR7-RDBS_1a-683x1024.jpeg" }]
+      }
+    ],
+    "description": "For those who tower above the average driver in height and performance, the VENOM series racing seats are the perfect fit. As the tallest seat in BRAUM’s lineup, the VENOM series seats offer BRAUM’s typical combination of style, support, and comfort, but in a form factor well suited for the 5’10” and above crowd. But make no mistake—the seats’ long shoulder bolsters are designed to accommodate shorter drivers as well; along with gentle thigh bolsters, they provide the perfect balance between the support you demand at the track and the comfort you need on the street. A powder coated high-strength tubular frame keeps you locked firmly in place while the injection molded foam, with its goldilocks-firm cushioning, provides the comfort you need for your long commute. The handlebar-type reclining mechanism allows for OEM-like, quick and easy reclining for the perfect seating angle. Choose between sleek and luxurious black or red leatherette, or high friction and breathable cloth, perfect for staying cool and firmly seated at the track.\n\nStrong, lightweight steel tubular frame\nInjection molded foam\nChoose from Leatherette or Cloth w/ Mesh Fabric\n Handle-type reclining mechanism\nLeatherette option comes with faux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n23 lbs. (without bracket or sliders)\nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 8,
+    "name": "FALCON-S2 SERIES Reclinable FRP Composite Seats | Dual Recliner",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | BLACK ALCANTARA | GREY STITCHING",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-BKBS2",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-BKBS2_1.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKBS2_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKBS2_3.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKBS2_4.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKBS2_5.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_Dimensions_600x600 (1).jpeg" }
+        ]
+      },
+      {
+        "name": "BRITISH TAN LEATHERETTE | BLACK ALCANTARA | BLACK STITCHING",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-BTBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-BTBS_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_Dimensions_600x600 (1).jpeg" },
+          { "url": "../assets/RS/BRR9R-BTBS_4.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK ALCANTARA | RED STITCHING",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9R-BKRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR9R-BKRS_2.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_4.jpeg" },
+          { "url": "../assets/RS/BRR9R-BKRS_Dimensions_600x600 (1).jpeg" }
+        ]
+      }
+    ],
+    "description": "BRAUM Racing’s BRAND NEW FALCON-S2 lightweight composite reclining series seats are wrapped in luxurious black leatherette & black alcantara / fabric inserts in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is both refined and well-proportioned. FALCON-S Seats are a new design by BRAUM Racing, featuring the classic shape of the FALCON series mixed with the sleek lines of the VENOM series. You will be pleased to find a dual knobs reclining mechanism for a fixed back seat feel, but still able to recline.\n\n The FALCON-S2 Series are exclusive, all-new reclining racing seats from BRAUM Racing. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight composite frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit. Vehicle specific seat brackets sold separately.\n\nStrong, lightweight FRP Composite Construction\nInjected Molded Foam\nHigh side bolster for extra leg support\nDual knobs adjustment reclining mechanism\nBottom mount style (will need vehicle-specific seat brackets) \nVehicle Specific Seat Bracket REQUIRED! (Sold Separately)\nComes with one seat and a dual lock slider for front-back adjustment\nFits up to 36” waist comfortably\nNet Weight approximately 23.7 lbs\nSold as individual (Priced per seat)\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 9,
+    "name": "ALPHA-X Series Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | RED TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR5-BREM",
+        "subimages": [
+          { "url": "../assets/RS/BRR5-BREM_1.jpeg" },
+          { "url": "../assets/RS/BRR5-BREM_2_600x800.jpeg" },
+          { "url": "../assets/RS/BRR5-BREM_2.jpeg" },
+          { "url": "../assets/RS/BRR5-BREM_3.jpeg" },
+          { "url": "../assets/RS/BRR5-BREM_Dimension.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | CARBON INSERTS - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR5-BKBK",
+        "subimages": [
+          { "url": "../assets/RS/BRR5-BKBK_1_new_1024x1024.jpeg" },
+
+          { "url": "../assets/RS/BRR5-BKBK_2_new_1024x1024.jpeg" },
+
+          { "url": "../assets/RS/BRR5-BKBK_3_new.jpeg" },
+          { "url": "../assets/RS/BRR5-BKBK_4.jpeg" },
+          { "url": "../assets/RS/BRR5-BKBK_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED INSERTS - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR5-BKRD",
+        "subimages": [
+          { "url": "../assets/RS/BRR5-BKRD_1.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRD_2.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRD_3.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRD_4.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRD_5.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRD_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "WHITE LEATHERETTE | BLACK INSERTS - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR5-WHBK",
+        "subimages": [
+          {
+            "url": "../assets/RS/BRR5-WHBK_1.jpeg"
+          },
+          { "url": "../assets/RS/BRR5-WHBK_2.jpeg" },
+          { "url": "../assets/RS/BRR5-WHBK_3.jpeg" },
+          { "url": "../assets/RS/BRR5-WHBK_4.jpeg" },
+          { "url": "../assets/RS/BRR5-WHBK_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | WHITE INSERTS - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKWW",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKWW2_2_large.jpeg" },
+          { "url": "../assets/RS/BRR5-BKWW_1_new.jpeg" },
+          { "url": "../assets/RS/BRR5-BKWW_2_new.jpeg" },
+          { "url": "../assets/RS/BRR5-BKWW_3_new.jpeg" },
+          { "url": "../assets/RS/BRR5-BKWW_4.jpeg" },
+          { "url": "../assets/RS/BRR5-BKWW_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | GREY STITCHING - Priced Per Pair ",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR5-BFGS",
+        "subimages": [
+          { "url": "../assets/RS/BRR5-BFGS_1.jpeg" },
+          { "url": "../assets/RS/BRR5-BFGS_2.jpeg" },
+          { "url": "../assets/RS/BRR5-BFGS_3.jpeg" },
+          { "url": "../assets/RS/BRR5-BFGS_4.jpeg" },
+          { "url": "../assets/RS/BRR5-BFGS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "RED CLOTH | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR5-RFBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR5-RFBS_1.jpeg" },
+          { "url": "../assets/RS/BRR5-RFBS_2.jpeg" },
+          { "url": "../assets/RS/BRR5-RFBS_3.jpeg" },
+          { "url": "../assets/RS/BRR5-RFBS_4.jpeg" },
+          { "url": "../assets/RS/BRR5-RFBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLACK STITCHING | LOW BASE VERSION",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKRS_Dimensions_600x600.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRS_1.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRS_2.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRS_3.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRS_4.jpeg" },
+          { "url": "../assets/RS/BRR5-BKRS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED STITCHING | LOW BASE VERSION",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR1-BKBS2_2_large.jpeg" },
+          { "url": "../assets/RS/BRR5-BKBS_1.jpeg" },
+          { "url": "../assets/RS/BRR5-BKBS_2.jpeg" },
+          { "url": "../assets/RS/BRR5-BKBS_3.jpeg" },
+          { "url": "../assets/RS/BRR5-BKBS_4.jpeg" },
+          { "url": "../assets/RS/BRR5-BKBS_Dimensions.jpeg" }
+        ]
+      }
+    ],
+    "description": "BRAUM Racing’s BRAND NEW ALPHA-X Series seats are wrapped in luxurious black leatherette in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is both refined and well-proportioned. ALPHA-X Seats are the newest design by BRAUM Racing, featuring the classic shape of ELITE series mixed with the sleek lines of the VENOM series. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments.\n\nThe ALPHA-X Series are exclusive, all-new reclining racing seats from BRAUM Racing. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit.\n\nStrong, lightweight steel tubular frame\nInjection molded foam\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n25 lbs. (without bracket or sliders)\nFits up to 42” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 10,
+    "name": "ORUE-S Series Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | RED PLAID - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6S-RDPF",
+        "subimages": [
+          { "url": "../assets/RS/BRR6S-RDPF_1.jpeg" },
+          { "url": "../assets/RS/BRR6S-RDPF_2.jpeg" },
+          { "url": "../assets/RS/BRR6S-RDPF_3.jpeg" },
+          { "url": "../assets/RS/BRR6S-RDPF_4.jpeg" },
+          { "url": "../assets/RS/BRR6S-RDPF_5.jpeg" },
+          { "url": "../assets/RS/BRR6S-RDPF_Dimensions_fix.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | GREY PLAID - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6S-GYPF",
+        "subimages": [
+          { "url": "../assets/RS/BRR6S-GYPF_1.jpeg" },
+          { "url": "../assets/RS/BRR6S-GYPF_2.jpeg" },
+          { "url": "../assets/RS/BRR6S-GYPF_3.jpeg" },
+          { "url": "../assets/RS/BRR6S-GYPF_4.jpeg" },
+          { "url": "../assets/RS/BRR6S-GYPF_Dimensions_fix.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | HONEYCOMB ALCANTARA | RED STITCHING",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6S-HXRS",
+        "subimages": [
+          { "url": "../assets/RS/BRR6S-HXRS_1.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXRS_2.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXRS_3.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXRS_4.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXRS_5.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | HONEYCOMB ALCANTARA | ORANGE STITCHING",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6S-HXOS",
+        "subimages": [
+          { "url": "../assets/RS/BRR6S-HXOS_1.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXOS_2.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXOS_3.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXOS_4.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXOS_5.jpeg" },
+          { "url": "../assets/RS/BRR6S-HXOS_Dimensions_fix.jpeg" }
+        ]
+      }
+    ],
+    "description": "BRAUM Racing’s BRAND NEW ORUE-S Series seats are wrapped in luxurious black polo fabric with plaid fabric pattern in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is both refined and well-proportioned. ORUE-S Seats are the newest design by BRAUM Racing, featuring the classic shape of the ORUE series mixed with the sleek lines of the ADVAN series. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments. Choose between 4 different options for the perfect matching or contrasting interior.\n\nThe ORUE-S Series are exclusive, all-new reclining racing seats from BRAUM Racing. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit.\n\nStrong, lightweight steel tubular frame\nInjection molded foam\nHigher leg bolster for extra support\n4 color options\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n25 lbs. (without bracket or sliders)\nFits up to 40” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 11,
+    "name": "ORUE SERIES Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6-BKBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR6-BKBS_1.jpeg" },
+          { "url": "../assets/RS/BRR6-BKBS_2.jpeg" },
+          { "url": "../assets/RS/BRR6-BKBS_3.jpeg" },
+          { "url": "../assets/RS/BRR6-BKBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "WHITE LEATHERETTE | DIAMOND | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6-WDBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR6-WDBS_1.jpeg" },
+          { "url": "../assets/RS/BRR6-WDBS_2.jpeg" },
+          { "url": "../assets/RS/BRR6-WDBS_3.jpeg" },
+          { "url": "../assets/RS/BRR6-WDBS_4.jpeg" },
+          { "url": "../assets/RS/BRR6-WDBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | DIAMOND | WHITE TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6-BDWS",
+        "subimages": [
+          { "url": "../assets/RS/BRR6-BDWS_1.jpeg" },
+          { "url": "../assets/RS/BRR6-BDWS_2.jpeg" },
+          { "url": "../assets/RS/BRR6-BDWS_3.jpeg" },
+          { "url": "../assets/RS/BRR6-BDWS_4.jpeg" },
+          { "url": "../assets/RS/BRR6-BDWS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | DIAMOND | RED TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6-RDBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR6-RDBS_1.jpeg" },
+          { "url": "../assets/RS/BRR6-RDBS_2.jpeg" },
+          { "url": "../assets/RS/BRR6-RDBS_3.jpeg" },
+          { "url": "../assets/RS/BRR6-RDBS_4.jpeg" },
+          { "url": "../assets/RS/BRR6-RDBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "RED LEATHERETTE | DIAMOND | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR6-RDBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR6-RDBS_1.jpeg" },
+          { "url": "../assets/RS/BRR6-RDBS_2.jpeg" },
+          { "url": "../assets/RS/BRR6-RDBS_3.jpeg" },
+          { "url": "../assets/RS/BRR6-RDBS_4.jpeg" },
+          { "url": "../assets/RS/BRR6-RDBS_Dimensions.jpeg" }
+        ]
+      }
+    ],
+    "description": "BRAUM Racing’s BRAND NEW ORUE Series seats are wrapped in luxurious black leatherette in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is both refined and well-proportioned. ORUE Seats are the newest design by BRAUM Racing, featuring the classic shape of the ELITE series mixed with the sleek lines of the VENOM series. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments. Choose between 3 different stitching colors for the perfect matching or contrasting interior.\n\nThe ORUE Series are exclusive, all-new reclining racing seats from BRAUM Racing. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit.\n\nStrong, lightweight steel tubular frame\nInjection molded foam\n5 color options\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n25 lbs. (without bracket or sliders)\nFits up to 40” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 12,
+    "name": "ELITE-R SERIES Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "RED LEATHERETTE | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-RDBP",
+        "subimages": [
+          { "url": "../assets/RS/BRR1R-RDBP_1.jpeg" },
+          { "url": "../assets/RS/BRR1R-RDBP_2.jpeg" },
+          { "url": "../assets/RS/BRR1R-RDBP_3.jpeg" },
+          { "url": "../assets/RS/BRR1R-RDBP_4.jpeg" },
+          { "url": "../assets/RS/BRR1R-RDBP_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "RED CLOTH | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-RFBP",
+        "subimages": [
+          { "url": "../assets/RS/BRR1R-RFBP_1.jpeg" },
+          { "url": "../assets/RS/BRR1R-RFBP_2.jpeg" },
+          { "url": "../assets/RS/BRR1R-RFBP_3.jpeg" },
+          { "url": "../assets/RS/BRR1R-RFBP_4.jpeg" },
+          { "url": "../assets/RS/BRR1R-RFBP_5.jpeg" },
+          { "url": "../assets/RS/BRR1R-RFBP_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK | RED CLOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-BFRD",
+        "subimages": [
+          { "url": "../assets/RS/BRR1R-BFRD_1.jpeg" },
+          { "url": "../assets/RS/BRR1R-BFRD_2.jpeg" },
+          { "url": "../assets/RS/BRR1R-BFRD_3.jpeg" },
+          { "url": "../assets/RS/BRR1R-BFRD_4.jpeg" },
+          { "url": "../assets/RS/BRR1R-BFRD_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-BKRP",
+        "subimages": [
+          { "url": "../assets/RS/BRR1R-BKRP_1.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKRP_2.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKRP_3.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKRP_4.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKRP_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-BKBP",
+        "subimages": [
+          { "url": "../assets/RS/BRR1R-BKBP_1.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKBP_2.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKBP_3.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKBP_4.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKBP_5.jpeg" },
+          { "url": "../assets/RS/BRR1R-BKBP_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | WHITE TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-BFWP",
+        "subimages": [
+          { "url": "../assets/RS/BRR1R-BFWP_1.jpeg" },
+          { "url": "../assets/RS/BRR1R-BFWP_2.jpeg" },
+          { "url": "../assets/RS/BRR1R-BFWP_3.jpeg" },
+          { "url": "../assets/RS/BRR1R-BFWP_4.jpeg" },
+          { "url": "../assets/RS/BRR1R-BFWP_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLUE CLOTH | BLACK TRIM - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-BUBP",
+        "subimages": [
+          { "url": "../assets/RS/BRR1R-BUBP_1.jpeg" },
+          { "url": "../assets/RS/BRR1R-BUBP_2.jpeg" },
+          { "url": "../assets/RS/BRR1R-BUBP_3.jpeg" },
+          { "url": "../assets/RS/BRR1R-BUBP_4.jpeg" },
+          { "url": "../assets/RS/BRR1R-BUBP_Dimensions.jpeg" }
+        ]
+      }
+    ],
+    "description": "These ELITE-R Series reclinable sport seats offer the best of both worlds by combining the signature Elite Series seat’s styling and comfort with a bucket seat “feel” by incorporating aggressive side bolstering and harness slots. They are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality.\n\nThey feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit. You and your passengers will be pleased to find a handle-type reclining mechanism for quick and easy, factory-like seat adjustments. Choose between 3 different color combinations for the perfect matching or contrasting interior.\n\nInjection molded foam\nStrong, lightweight steel tubular frame\nSide harness slots & Anti-Submarine slot\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n25 lbs. (without bracket or sliders)\nits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing."
+  },
+  {
+    "id": 13,
+    "name": "ADVAN SERIES Sport Reclinable Seats",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | CARBON INSERTS - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR2-BKBK",
+        "subimages": [
+          { "url": "../assets/RS/BRAUM-BRR2-BKBK_3.jpeg" },
+          { "url": "../assets/RS/BRAUM-BRR2-BKBK_4.jpeg" },
+          { "url": "../assets/RS/BRR2-BKBK_2.png" },
+          { "url": "../assets/RS/BRR2-BKBK_600x800.png" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR2-BKRS",
+        "subimages": [
+          {
+            "url": "../assets/RS/BRR2-BKRS_2.jpeg"
+          },
+          { "url": "../assets/RS/BRR2-BKRS_3.jpeg" },
+          { "url": "../assets/RS/BRR2-BKRS_4.jpeg" },
+          { "url": "../assets/RS/BRR2-BKRS.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | BLUE CLOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR2-BKBU",
+        "subimages": [
+          { "url": "../assets/RS/BRR2-BKBU_2Resized.jpeg" },
+          { "url": "../assets/RS/BRR2-BKBU-Resized.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | RED CLOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR2-BKRD",
+        "subimages": [
+          { "url": "../assets/RS/BRR2-BKRD_1.jpeg" },
+          { "url": "../assets/RS/BRR2-BKRD_2.jpeg" },
+          { "url": "../assets/RS/BRR2-BKRD_3.jpeg" },
+          { "url": "../assets/RS/BRR2-BKRD_4.jpeg" },
+          { "url": "../assets/RS/BRR2-BKRD_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | ALCANTARA INSERTS - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR2-BKGY",
+        "subimages": [
+          { "url": "../assets/RS/BRR2-BKGY_1.jpeg" },
+          { "url": "../assets/RS/BRR2-BKGY_2.jpeg" },
+          { "url": "../assets/RS/BRR2-BKGY_3.jpeg" },
+          { "url": "../assets/RS/BRR2-BKGY_4.jpeg" },
+          { "url": "../assets/RS/BRR2-BKGY_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "RED CLOTH | BLACK STITCHING - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR2-RJBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR2-RJBS_1.jpeg" },
+          { "url": "../assets/RS/BRR2-RJBS_2.jpeg" },
+          { "url": "../assets/RS/BRR2-RJBS_3.jpeg" },
+          { "url": "../assets/RS/BRR2-RJBS_4.jpeg" },
+          { "url": "../assets/RS/BRR2-RJBS_Dimensions.jpeg" }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH - Priced Per Pair",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR2-BKBS",
+        "subimages": [
+          { "url": "../assets/RS/BRR2-BKBS_2.png" },
+          { "url": "../assets/RS/BRR2-BKBS_3.jpeg" },
+          { "url": "../assets/RS/BRR2-BKBS_4.jpeg" },
+          { "url": "../assets/RS/BRR2-BKBS.png" }
+        ]
+      }
+    ],
+    "description": "The ADVAN series racing seats are designed for those who like to have their cake and eat it too. With the ADVAN series seats you don’t have to choose between practicality and performance. Like the rest of the BRAUM lineup, the ADVAN series seats offer street-friendly features like an easy to adjust, handle-type reclining mechanism, as well as easy to clean and aesthetically pleasing leatherette. All this in a track-friendly package, with features like strategically-placed anti-slip fabric and high thigh bolsters—the most aggressive in our lineup. Like the other seats in BRAUM’s lineup, the ADVAN series seats are also made with high strength steel tubular frames wrapped in our proprietary heat-and-pressure sensitive injection-molded foam for a one-of-a-kind fit and unmatched comfort. The result is a seat with all the benefits of a seat made for the street—the looks, durability, and ease of maintenance of leatherette and the convenience of a reclining mechanism—as well as the benefits of a track-oriented seat, like high-friction jacquard fabric for high-contact areas (back and legs) and aggressive bolstering. The ADVAN series seats are track ready without requiring track exclusivity, still allowing for effortless ingress and egress.\n\nStrong, lightweight steel tubular frame\nInjection molded foam\nHandle-type reclining mechanism\nFaux carbon fiber fabric backing\nBottom mount style (will need vehicle-specific seat brackets)\nComes with two seats and dual lock sliders for front-back adjustment\n23 lbs. (without bracket or sliders)\nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  }
+]

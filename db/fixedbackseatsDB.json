@@ -1,0 +1,616 @@
+[
+  {
+    "id": 1,
+    "name": "FALCON-S SERIES Fixed Back Bucket FRP Composite Seat",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE  ALCANTARA INSERTS  CARBON KEVLAR COMPOSITE - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9S-BKCK",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9S-BKCK_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKCK_2.jpeg"
+          },
+          { "url": "../assets/FBS/BRR9S-BKCK_3.jpeg" }
+        ]
+      },
+      {
+        "name": "RED ALCANTARA  BLACK STITCHING  BLACK GLITTER COMPOSITE - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9S-RSBG",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9S-RSBG_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-RSBG_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-RSBG_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-RSBG_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK ALCANTARA  RED STITCHING  RED GLITTER COMPOSITE - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9S-BSRG",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9S-BSRG_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BSRG_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BSRG_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BSRG_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH  ALCANTARA INSERTS  GREY STITCHING - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9S-BFGS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9S-BFGS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BFGS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BFGS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BFGS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE  ALCANTARA INSERTS  WHITE STITCHING - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9S-BKWS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_5.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_6.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_7.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_8.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKWS_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE  ALCANTARA INSERTS  RED STITCHING - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9S-BKRS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_5.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_6.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_7.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_8.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-BKRS_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "RED CLOTH  ALCANTARA INSERTS  BLACK STITCHING - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9S-RFBS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9S-RFBS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-RFBS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-RFBS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-RFBS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-RFBS_5.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9S-RFBS_Dimensions.jpeg"
+          }
+        ]
+      }
+    ],
+    "description": "The BRAUM FALCON S Composite FRP Bucket Seat features aggressive side bolsters for heavy track use, while the FRP shell boasts slots to allow use with 4pt, 5pt and 6pt harnesses. Vehicle specific seat brackets sold separately.\n\nFRP Construction & Carbon Kevlar Composite  \nInjected Molded Foam with removable bottom center cushion (High bottom cushion can be purchased separately)\nSide Mount Bracket Included\nVehicle Specific Seat Bracket REQUIRED! (Sold Separately)\nBelt guides for 4, 5 or 6 point harnesses (anti-sub belt).\nFits up to 38” waist\nNet Weight approximately 20.7 lbs\nSold Individually\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  },
+  {
+    "id": 2,
+    "name": "FALCON-X SERIES FIA Certified Fixed Back Racing Seat",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | BLACK STITCHING - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR8-BKBP",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR8-BKBP_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BKBP_2_600x800.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BKBP_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BKBP_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BKBP_Dimensions.jpeg"
+          },
+          {
+            "url": "../assets/FBS/IMG_7482.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | WHITE TRIM - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR8-BFWP",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR8-BFWP_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFWP_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFWP_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFWP_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFWP_5.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFWP_Dimensions.jpeg"
+          },
+          {
+            "url": "../assets/FBS/IMG_7482.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | RED TRIM - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR8-BFRP",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR8-BFRP_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFRP_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFRP_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFRP_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFRP_5.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR8-BFRP_Dimensions.jpeg"
+          },
+          {
+            "url": "../assets/FBS/IMG_7482.jpeg"
+          }
+        ]
+      }
+    ],
+    "description": "The FALCON X fixed back seat offers BRAUM Racing’s typical combination of style, support, and comfort, but with the added benefit of being FIA Approved. The seat’s long shoulder bolsters are designed to accommodate drivers of all sizes; along with gentle thigh bolsters, they provide the perfect balance between the support you demand at the track and the comfort you need on the street. With its fixed back bucket seat design, any corner on the track will be handled with absolute precision and accuracy, while the injection molded foam, with its goldilocks-firm cushioning, provides the comfort you need for your long commute.\n\nFIA Homologation: 8855-1999 (not valid after 2023)\nAnti-Submarine Belt Slot\nStrong, lightweight steel tubular frame\nFixed Back Bucket\nInjection molded foam\nBlack leatherette and with faux carbon fiber fabric backing\nPerforated Leatherette shoulder patches\nBottom mount compatibility (Slider is required for Planted seat bracket installation)\nComes with one bucket seat + adapter mount (Universal slider sold separately)\n28 lbs.\nFits up to 36” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  },
+  {
+    "id": 3,
+    "name": "FALCON-R SERIES Fixed Back Bucket FRP Composite Seat",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK ALCANTARA | CARBON KEVLAR COMPOSITE - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9-BSCK",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9-BSCK_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-BSCK_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-BSCK_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/FalconR_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK | RED PLAID - Priced Per Seat",
+        "subprice": "Contact us for Price Details! ",
+        "SKU": "BRR9-RDPF",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9-RDPF.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-RDPF2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/FalconR_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9-BKBS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9-BKBS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-BKBS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-BKBS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-BKBS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/FalconR_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLUE CLOTH - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9-BUBS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9-BUBS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-BUBS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-BUBS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-BUBS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/FalconR_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "RED CLOTH - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR9-RDBS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR9-RDBS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-RDBS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-RDBS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR9-RDBS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/FalconR_Dimensions.jpeg"
+          }
+        ]
+      }
+    ],
+
+    "description": "The BRAUM FALCON R Composite FRP Bucket Seat features aggressive side bolsters for heavy track use, while the FRP shell boasts slots to allow use with 4pt, 5pt and 6pt harnesses. BRAUM side-mount seat brackets are included with purchase. Vehicle specific seat brackets sold separately.\n\nFRP Construction  & Carbon Kevlar Composite\nCrash Tested\nInjected Molded Foam\nSide Mount Bracket is Included \nVehicle Specific Seat Bracket REQUIRED! (Sold Separately)\nBelt guides for 4, 5 or 6 point harnesses (anti-sub belt).\nFits up to 34” waist comfortably\nNet Weight approximately 18.7 lbs\nSold Individually\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  },
+  {
+    "id": 4,
+    "name": "ELITE-R Fixed Back Bucket Seat",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK CLOTH | BLACK TRIM - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-BKBS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR1R-BKBS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1R-BKBS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1R-BKBS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1R-BKBS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1R-BKBS_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK CLOTH | RED TRIM - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1R-BKRS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR1R-BKRS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1R-BKRS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1R-BKRS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1R-BKRS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1R-BKRS_Dimensions.jpeg"
+          }
+        ]
+      }
+    ],
+    "description": "These ELITE-R Series fixed back seat offer BRAUM Racing’s typical combination of style, support, and comfort, but in a form factor well suited for the 5’10” and above crowd. But make no mistake—the seats’ long shoulder bolsters are designed to accommodate shorter drivers as well; along with gentle thigh bolsters, they provide the perfect balance between the support you demand at the track and the comfort you need on the street. With our fixed back bucket seat design, any corner on the track will be handled with absolute precision and accuracy, while the injection molded foam, with its goldilocks-firm cushioning, provides the comfort you need for your long commute.\n\nStrong, lightweight steel tubular frame\nInjection molded foam\n2 color options\nSide Harness slots & Anti-Submarine slot\nFixed Back \nFaux carbon fiber fabric backing\nBottom & Side mount style (will need vehicle-specific seat brackets)\nComes with 1 seat and dual lock slider for front-back adjustment\n25 lbs. (without bracket or sliders)\nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  },
+  {
+    "id": 5,
+    "name": "ELITE Fixed Back Bucket Seat",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1-BKBS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR1-BKBS-FB_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1-BKBS-FB_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1-BKRS_Dimensions_600x600.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE V2 - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR1X-BKBS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR1X-BKBS-FB_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1X-BKBS-FB_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1X-BKBS-FB_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1X-BKBS-FB_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR1-BKRS_Dimensions_600x600.jpeg"
+          }
+        ]
+      }
+    ],
+    "description": "The ELITE & ELITE X Series are wrapped in thick, high quality suede or leatherette in a sleek, aggressive, race-inspired shape. The result is an understated yet unmistakable silhouette that is at the same time both understated and conspicuous. Spectators will be left scratching their head over their OEM look and aggressive aftermarket appeal. Fixed back structure for maximum rigidity and compact design for small vehicles.\n\nThe ELITE & ELITE X Series are exclusive, all-new fixed back racing seat from BRAUM Racing. These seats are perfect for those who want to improve the looks, comfort and stability of their seats without sacrificing practicality. They feature a strong, lightweight tubular frame and injection molded foam for the ultimate combination of comfort, performance, and durability. The bolsters are pronounced and strategically shaped without being intrusive, so you can stay locked in and enjoy your drive without dreading the discomfort of ingress and egress that a fixed bucket seat would impose. The firm, high density foam provides excellent support while its heat and pressure sensitivity allows the cushion to soften and comply with your body’s shape for a more customized fit.\n\nStrong, lightweight steel tubular frame\nFixed back construction for maximum rigidity\nBottom Mount Style\nInjected Molded Foam\nUniversal Sliders are Included \nPerfect for narrow interior vehicles\nVehicle Specific Seat Bracket REQUIRED! (Sold Separately)\nFits up to 38” waist comfortably\nNet Weight approximately 23.2 lbs (Without Slider & Bracket)\nSold Individually\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  },
+  {
+    "id": 6,
+    "name": "VENOM-R Fixed Back Bucket Seat",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK CLOTH - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-BKFB",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR7-BKFB_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BKFB_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BKFB_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BKFB_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BKFB_5.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BKFB_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "NAVY BLUE CLOTH - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-BUFB",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR7-BUFB_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BUFB_1_1024x1024.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BUFB_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BUFB_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BKFB_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "RED CLOTH - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-RDFB",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR7-RDFB_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-RDFB_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-RDFB_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-RDFB_5.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-RDFB_Dimensions.jpeg"
+          }
+        ]
+      }
+    ],
+    "description": "Our VENOM-R fixed back seat offer BRAUM Racing’s typical combination of style, support, and comfort, but in a form factor well suited for the 5’10” and above crowd. But make no mistake—the seats’ long shoulder bolsters are designed to accommodate shorter drivers as well; along with gentle thigh bolsters, they provide the perfect balance between the support you demand at the track and the comfort you need on the street. With our fixed back bucket seat design, any corner on the track will be handled with absolute precision and accuracy, while the injection molded foam, with its goldilocks-firm cushioning, provides the comfort you need for your long commute.\n\nStrong, lightweight steel tubular frame\nFixed Back Bucket\nSide Harness slots & Anti-Submarine slot\nInjection molded foam\nComes with faux carbon fiber fabric backing\nBottom & side mount compatibility (will need vehicle-specific seat brackets)\nComes with one bucket seat and dual lock slider for front-back adjustment\n22 lbs. (without bracket or sliders)\nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  },
+  {
+    "id": 7,
+    "name": "VENOM-X Fixed Back Bucket Seat",
+    "price": "Contact us for Price Details!",
+    "hasColorOptions": true,
+    "subnames": [
+      {
+        "name": "BLACK LEATHERETTE | DIAMOND | WHITE TRIM - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-BDWS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR7-BDWS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BDWS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BDWS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BDWS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BDWS_Dimensions.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "BLACK LEATHERETTE | DIAMOND | RED TRIM - Priced Per Seat",
+        "subprice": "Contact us for Price Details!",
+        "SKU": "BRR7-BDRS",
+        "subimages": [
+          {
+            "url": "../assets/FBS/BRR7-BDRS_1.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BDRS_2.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BDRS_3.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BDRS_4.jpeg"
+          },
+          {
+            "url": "../assets/FBS/BRR7-BDRS_Dimensions.jpeg"
+          }
+        ]
+      }
+    ],
+    "description": "Our VENOM-X fixed back seat offer BRAUM Racing’s typical combination of style, support, and comfort, but in a form factor well suited for the 5’10” and above crowd. But make no mistake—the seats’ long shoulder bolsters are designed to accommodate shorter drivers as well; along with gentle thigh bolsters, they provide the perfect balance between the support you demand at the track and the comfort you need on the street. With our fixed back bucket seat design, any corner on the track will be handled with absolute precision and accuracy, while the injection molded foam, with its goldilocks-firm cushioning, provides the comfort you need for your long commute.\n\nStrong, lightweight steel tubular frame\nFixed Back Bucket\nSide Harness slots & Anti-Submarine slot\nInjection molded foam\nComes with faux carbon fiber fabric backing\nBottom & side mount compatibility (will need vehicle-specific seat brackets)\nComes with one bucket seat and dual lock slider for front-back adjustment\n22 lbs. (without bracket or sliders)\nFits up to 38” waist\nLimited Lifetime Warranty\nFor more information on custom order please contact us at bespoke@braumracing.com\nPlease read the Terms & Conditions before purchasing. "
+  }
+]

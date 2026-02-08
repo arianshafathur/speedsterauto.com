@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PHOENIX Bodykit - Speedster Autoworks</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"/>
+
+  <style>
+    body { margin:0; font-family:'Plus Jakarta Sans', sans-serif; background:#111; color:#fff; line-height:1.6; }
+    a { text-decoration:none; }
+
+    /* Navbar */
+    .navbar { display:flex; justify-content:space-between; align-items:center; padding:15px 40px; background:#000; position:sticky; top:0; z-index:1000; }
+    .navbar-logo img { height:50px; }
+    .navbar-nav ul { display:flex; list-style:none; margin:0; padding:0; }
+    .navbar-nav li { position:relative; }
+    .navbar-nav li a { color:#FFD700; padding:10px 15px; display:block; transition:0.3s; }
+    .navbar-nav li a:hover { color:#fff; }
+    .navbar-nav ul .dropdown, .subDrop, .droplist { display:none; position:absolute; background:#111; padding:10px 0; list-style:none; top:100%; left:0; min-width:200px; border-radius:8px; }
+    .navbar-nav li:hover > ul { display:block; }
+    .navbar-nav li ul li { width:100%; }
+    .navbar-nav li ul li a { padding:10px 15px; }
+
+    /* Hero Section */
+    .hero { background: url("../img/phoenix_hero.png") center/cover no-repeat; height:90vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+    .hero h1 { font-size:3rem; color:#FFD700; margin-bottom:1rem; text-shadow:2px 2px 6px #000; }
+    .hero p { font-size:1.2rem; max-width:700px; color:#fff; }
+    .cta-btn { display:inline-block; margin-top:1.5rem; padding:0.8rem 2rem; background:#FFD700; color:#111; border-radius:5px; font-weight:bold; transition:0.3s; }
+    .cta-btn:hover { background:#e6c200; }
+
+    /* Section Titles */
+    .section { padding:80px 20px; max-width:1200px; margin:auto; }
+    .section h2 { color:#FFD700; text-align:center; margin-bottom:50px; font-size:2rem; }
+
+    /* Packages Grid */
+    .packages { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px; }
+    .package-box { background:#1a1a1a; border:1px solid #FFD700; border-radius:12px; overflow:hidden; text-align:center; padding:20px; transition:transform 0.3s; }
+    .package-box:hover { transform:translateY(-5px); box-shadow:0 0 20px #FFD700; }
+    .package-box img { width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:15px; }
+    .package-box h3 { color:#FFD700; margin-bottom:10px; font-size:1.4rem; }
+    .package-box p { color:#ccc; font-size:0.95rem; }
+
+    /* Zigzag layout for details */
+    .zigzag { display:flex; flex-wrap:wrap; gap:30px; align-items:center; margin-bottom:60px; }
+    .zigzag img { flex:1; border-radius:12px; max-width:500px; }
+    .zigzag .text { flex:1; padding:20px; }
+    .zigzag:nth-child(even) { flex-direction:row-reverse; }
+    .zigzag .text h3 { color:#FFD700; margin-bottom:15px; font-size:1.6rem; }
+    .zigzag .text p { color:#ccc; font-size:1rem; }
+
+    /* Call to Action */
+    .cta-wrapper { text-align:center; margin-top:40px; }
+    .cta-order { background:#FFD700; padding:12px 25px; border-radius:30px; font-size:1.1rem; color:#111; display:inline-flex; align-items:center; gap:10px; font-weight:bold; transition:0.3s; }
+    .cta-order:hover { background:#e6c200; }
+
+    /* Footer */
+    footer { background:#000; color:#ccc; padding:60px 40px; }
+    .footer-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; margin-bottom:40px; }
+    .footer-col h4 { color:#FFD700; margin-bottom:15px; }
+    .footer-col ul { list-style:none; padding:0; margin:0; line-height:2; }
+    .footer-col a { color:#ccc; transition:0.3s; }
+    .footer-col a:hover { color:#FFD700; }
+    .social-links { display:flex; gap:15px; margin-top:10px; }
+    .social-links a { font-size:1.5rem; color:#FFD700; }
+    .social-links a:hover { color:#fff; }
+    .credit { text-align:center; color:#888; font-size:0.9rem; margin-top:20px; }
+
+    /* Floating WhatsApp */
+    .whatsapp-float { position:fixed; bottom:20px; right:20px; background:#25d366; color:#fff !important; border-radius:30px; padding:10px 20px; font-size:16px; font-weight:bold; display:flex; align-items:center; box-shadow:2px 2px 8px rgba(0,0,0,0.3); z-index:1000; transition:0.3s; }
+    .whatsapp-float i { font-size:24px; margin-right:10px; }
+    .whatsapp-float:hover { background:#20b954; }
+
+    @media(max-width:768px){
+      .zigzag { flex-direction:column; }
+      .zigzag:nth-child(even) { flex-direction:column; }
+      .zigzag img, .zigzag .text { flex:100%; max-width:100%; }
+    /* Reset dropdown */
+    .navbar-nav li ul.dropdown,
+    .navbar-nav li ul.subDrop,
+    .navbar-nav li ul.droplist {
+      display: none;
+      position: absolute;
+      background: #111;
+      padding: 10px 0;
+      border-radius: 8px;
+      min-width: 220px;
+      top: 100%;
+      left: 0;
+    }
+    
+    /* Main dropdown muncul saat hover parent langsung */
+    .navbar-nav li:hover > ul.dropdown {
+      display: block;
+    }
+    
+    /* Submenu muncul hanya saat hover parent di subDrop */
+    .navbar-nav li ul.dropdown li:hover > ul.subDrop {
+      display: block;
+      top: 0;
+      left: 100%;
+    }
+    
+    /* Sub-submenu muncul hanya saat hover parent di droplist */
+    .navbar-nav li ul.subDrop li:hover > ul.droplist {
+      display: block;
+      top: 0;
+      left: 100%;
+    }
+    
+    /* Style link */
+    .navbar-nav li a {
+      color: #FFD700;
+      padding: 10px 20px;
+      display: block;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    
+    .navbar-nav li a:hover {
+      color: #fff;
+    }
+    /* Chevron default hidden */
+    .navbar-nav li > a > i.fas {
+      display: none;
+    }
+    
+    /* Tampilkan chevron untuk item yang memiliki submenu */
+    .navbar-nav li:has(ul) > a > i.fas {
+      display: inline-block;
+      margin-left: 5px;
+      font-size: 0.8rem;
+      transition: transform 0.3s;
+    }
+    
+    /* Rotasi chevron saat hover */
+    .navbar-nav li:has(ul):hover > a > i.fas {
+      transform: rotate(90deg);
+    }
+  </style>
+</head>
+<body>
+
+    <!-- NavBar Start -->
+    <nav class="navbar">
+      <a href="../index.html" class="navbar-logo">
+        <img src="../img/logoHitam.png" alt="Speedster Logo" />
+      </a>
+    
+      <div class="navbar-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          
+          <li class="has-dropdown">
+            <a href="#">Category <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li>
+                <a href="/productPage/FiretechnikFireSuppressionSystem.html">Fire Suppression System</a>
+              </li>
+              <li class="has-subdrop">
+                <a href="#">Aftermarket Suspension <i class="fas fa-chevron-right"></i></a>
+                <ul class="subDrop">
+                  <li class="has-droplist">
+                    <a href="#">America <i class="fas fa-chevron-right"></i></a>
+                    <ul class="droplist">
+                      <li><a href="./catalogPage/FORD_catalog.html">Ford</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-droplist">
+                    <a href="#">Asia <i class="fas fa-chevron-right"></i></a>
+                    <ul class="droplist">
+                      <li><a href="./catalogPage/HON_catalog.html">Honda</a></li>
+                      <li><a href="./catalogPage/HYUN_catalog.html">Hyundai</a></li>
+                      <li><a href="./catalogPage/LEX_catalog.html">Lexus</a></li>
+                      <li><a href="./catalogPage/MAZ_catalog.html">Mazda</a></li>
+                      <li><a href="./catalogPage/MIT_catalog.html">Mitsubishi</a></li>
+                      <li><a href="./catalogPage/NIS_catalog.html">Nissan</a></li>
+                      <li><a href="./catalogPage/SUB_catalog.html">Subaru</a></li>
+                      <li><a href="./catalogPage/SUZ_catalog.html">Suzuki</a></li>
+                      <li><a href="./catalogPage/TOY_catalog.html">Toyota</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-droplist">
+                    <a href="#">Europe <i class="fas fa-chevron-right"></i></a>
+                    <ul class="droplist">
+                      <li><a href="./catalogPage/AUDI_catalog.html">Audi</a></li>
+                      <li><a href="./catalogPage/BMW_catalog.html">BMW</a></li>
+                      <li><a href="./catalogPage/BENZ_catalog.html">Mercedes Benz</a></li>
+                      <li><a href="./catalogPage/MINI_catalog.html">Mini</a></li>
+                      <li><a href="./catalogPage/POR_catalog.html">Porsche</a></li>
+                      <li><a href="./catalogPage/VW_catalog.html">Volkswagen</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+    
+              <li><a href="./catalogPage/FBS_catalog.html">Fixed Back Seats</a></li>
+              <li><a href="./catalogPage/RS_catalog.html">Reclinable Seats</a></li>
+              <li><a href="./catalogPage/RH_catalog.html">Racing Harnesses</a></li>
+              <li><a href="./catalogPage/ACC_catalog.html">Accessories</a></li>
+            </ul>
+          </li>
+    
+          <li><a href="./order.html">Order</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- NavBar End -->
+
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>PHOENIX Bodykit</h1>
+    <p>Transform your car with lightweight, custom, and exotic body solutions.</p>
+    <a href="#packages" class="cta-btn">Explore Packages</a>
+  </section>
+
+  <!-- Packages Overview -->
+  <section id="packages" class="section">
+    <h2>Our Main Packages</h2>
+    <div class="packages">
+      <div class="package-box">
+        <img src="../img/PB_PhoenixLogo.png" alt="Lightweight Package">
+        <h3>Lightweight Package</h3>
+        <p>Simple package to reduce car weight and improve performance.</p>
+      </div>
+      <div class="package-box">
+        <img src="../img/PB_PhoenixLogo.png" alt="Custom Bodykit">
+        <h3>Custom Bodykit</h3>
+        <p>Upgrade your car's look with tailored body parts for a unique style.</p>
+      </div>
+      <div class="package-box">
+        <img src="../img/PB_PhoenixLogo.png" alt="Exotic Car Body Swap">
+        <h3>Exotic Car Body Swap</h3>
+        <p>Transform your car into a dream vehicle by replacing the entire body.</p>
+      </div>
+    </div>
+    <div class="cta-wrapper">
+      <a href="https://wa.me/6287715032001" class="cta-order" target="_blank"><i class="fab fa-whatsapp"></i> Order via WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Packages Details Zigzag -->
+  <section id="details" class="section">
+    <h2>Package Details</h2>
+
+    <div class="zigzag">
+      <img src="../img/PB_PhoenixLogo.png" alt="Lightweight Detail">
+      <div class="text">
+        <h3>Lightweight Package</h3>
+        <p>This package reduces weight with carbon fiber panels, improving acceleration and handling while keeping the classic style.</p>
+      </div>
+    </div>
+
+    <div class="zigzag">
+      <img src="../img/PB_PhoenixLogo.png" alt="Custom Bodykit Detail">
+      <div class="text">
+        <h3>Custom Bodykit</h3>
+        <p>Tailor-made body parts to enhance style, aerodynamics, and uniqueness according to your preference.</p>
+      </div>
+    </div>
+
+    <div class="zigzag">
+      <img src="../img/PB_PhoenixLogo.png" alt="Exotic Car Body Swap Detail">
+      <div class="text">
+        <h3>Exotic Car Body Swap</h3>
+        <p>Transform your car into an exotic dream vehicle by replacing the full body. Achieve the look and feel of high-end cars.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Start -->
+    <footer class="footer" style="background:#111; color:#fff; padding:40px 20px;">
+      <div class="container" style="max-width:1200px; margin:auto;">
+        <div class="footer-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:20px;">
+    
+          <!-- Shop -->
+          <div class="footer-col">
+            <h4 style="margin-bottom:10px; font-size:1rem;">Shop</h4>
+            <ul style="list-style:none; padding:0; margin:0; line-height:1.6;">
+              <li><a href="../index.html" style="color:#ccc; text-decoration:none;">Home</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Categories</a></li>
+              <li><a href="../order.html" style="color:#ccc; text-decoration:none;">Order</a></li>
+            </ul>
+          </div>
+    
+          <!-- Firetechnik System -->
+          <div class="footer-col">
+            <h4 style="margin-bottom:10px; font-size:1rem;">FIRETECHNIK System</h4>
+            <ul style="list-style:none; padding:0; margin:0; line-height:1.6;">
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Product Line</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Extreme Racing</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Full Racing</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Classic Car</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Services</a></li>
+            </ul>
+          </div>
+    
+          <!-- BRAUM Racing -->
+          <div class="footer-col">
+            <h4 style="margin-bottom:10px; font-size:1rem;">BRAUM Racing</h4>
+            <ul style="list-style:none; padding:0; margin:0; line-height:1.6;">
+              <li><a href="../catalogPage/FBS_catalog.html" style="color:#ccc; text-decoration:none;">Fixed Back Seats</a></li>
+              <li><a href="../catalogPage/RS_catalog.html" style="color:#ccc; text-decoration:none;">Reclinable Seats</a></li>
+              <li><a href="../catalogPage/RH_catalog.html" style="color:#ccc; text-decoration:none;">Racing Harnesses</a></li>
+              <li><a href="../catalogPage/ACC_catalog.html" style="color:#ccc; text-decoration:none;">Accessories</a></li>
+            </ul>
+          </div>
+    
+          <!-- RAPTOR Coilovers -->
+          <div class="footer-col">
+            <h4 style="margin-bottom:10px; font-size:1rem;">RAPTOR Coilovers</h4>
+            <ul style="list-style:none; padding:0; margin:0; line-height:1.6;">
+              <li><a href="#" style="color:#ccc; text-decoration:none;">America</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Asia</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Europe</a></li>
+            </ul>
+          </div>
+    
+          <!-- PHOENIX Bodykit -->
+          <div class="footer-col">
+            <h4 style="margin-bottom:10px; font-size:1rem;">PHOENIX Bodykit</h4>
+            <ul style="list-style:none; padding:0; margin:0; line-height:1.6;">
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Lightweight Package</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Custom Bodykit</a></li>
+              <li><a href="#" style="color:#ccc; text-decoration:none;">Exotic Car Body Swap</a></li>
+            </ul>
+          </div>
+    
+          <!-- Social Links -->
+          <div class="footer-col">
+            <h4 style="margin-bottom:10px; font-size:1rem;">Follow Us</h4>
+            <div class="social-links" style="display:flex; gap:10px; font-size:1.3rem;">
+              <a href="https://wa.me/6287715032001" target="_blank" style="color:#25d366;"><i class="fab fa-whatsapp"></i></a>
+              <a href="https://www.instagram.com/speedsterauto.id" target="_blank" style="color:#fff;"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.youtube.com/@SpeedsterAutoworksIndonesia" target="_blank" style="color:#fff;"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+    
+        </div>
+    
+        <div class="credit" style="text-align:center; color:#777; font-size:0.9rem; margin-top:20px;">
+          <p>Copyright &copy; 2024 Speedster Autoworks. All Right Reserved</p>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/6287715032001" class="whatsapp-float" target="_blank" style="position:fixed; bottom:20px; right:20px; background:#25d366; color:#fff; padding:14px 18px; border-radius:50px; display:flex; align-items:center; gap:10px; font-weight:bold; text-decoration:none; z-index:1000;">
+      <i class="fab fa-whatsapp"></i> <span>Contact Us</span>
+    </a>
+
+  </body>
+</html>
